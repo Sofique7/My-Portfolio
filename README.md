@@ -1,7 +1,7 @@
 <div align="center">
   <br />
     <a href="https://www.youtube.com/watch?v=E-fdPfRxkzQ" target="_blank">
-      <img src="public/images/readme.png" alt="Project Banner">
+      <img src="images/readme.png" alt="Project Banner">
     </a>
   <br />
 
@@ -11,10 +11,11 @@
     <img src="https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
   </div>
 
-  <h3 align="center">Interactive 3D Portfolio Website</h3>
+ <h3 align="center">🚀 Interactive 3D Portfolio Website</h3>
 
-   <div align="center">
-     Build this project step by step with our detailed tutorial on <a href="https://www.youtube.com/@javascriptmastery/videos" target="_blank"><b>JavaScript Mastery</b></a> YouTube. Join the JSM family!
+<div align="center">
+  👋 Hi, I'm <b>Sofiqul Islam</b>, a passionate Frontend Developer and B.Tech student. This 3D Portfolio showcases my projects, skills, and experience through immersive 3D animations, smooth interactions, and modern web technologies including React, Three.js, GSAP, and Tailwind CSS.
+</div>
     </div>
 </div>
 
@@ -27,22 +28,22 @@
 5. 🔗 [Assets & Snippets](#links)
 6. 🚀 [More](#more)
 
-## ⚠️ Tutorial
+## 👨‍💻 About Me
 
-This repository contains the code corresponding to an in-depth tutorial available on our YouTube channel, <a href="https://www.youtube.com/@javascriptmastery/videos" target="_blank"><b>JavaScript Mastery</b></a>.
+Hi, I'm **Sofiqul Islam**, a passionate Frontend Developer and B.Tech student.
 
-If you prefer visual learning, this is the perfect resource for you. Follow our tutorial to learn how to build projects like these step-by-step in a beginner-friendly manner!
+This 3D Portfolio showcases my skills, projects, and experience using modern web technologies such as React, Three.js, GSAP, Tailwind CSS, and Vite.
 
-<a href="https://www.youtube.com/watch?v=E-fdPfRxkzQ" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/1736fca5-a031-4854-8c09-bc110e3bc16d" /></a>
+### What You'll Find Here
 
-## <a name="introduction">🤖 Introduction</a>
+- Interactive 3D animations
+- Smooth GSAP transitions
+- Responsive modern UI
+- Project showcase section
+- Contact and social links
+- Optimized performance
 
-The 3D Portfolio project is a highly engaging personal website that features animated 3D scenes, smooth camera transitions, interactive model showcases, and responsive design. It’s ideal for developers, designers, or freelancers looking to stand out in the digital crowd.
-
-If you're getting started and need assistance or face any bugs, join our active Discord community with over **50k+** members. It's a place where people help each other out.
-
-<a href="https://discord.com/invite/n6EdbFJ" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/618f4872-1e10-42da-8213-1d69e486d02e" /></a>
-
+I'm continuously learning and building innovative web experiences. Feel free to explore my portfolio and connect with me.
 ## <a name="tech-stack">⚙️ Tech Stack</a>
 
 - Three.js
@@ -120,23 +121,3 @@ npm run dev
 
 Open [http://localhost:5173](http://localhost:5173/) in your browser to view the project.
 
-
-## <a name="links">🔗 Assets and Snippets</a>
-
-Assets and snippets used in the project can be found in the **[video kit](https://jsm.dev/pfolio25-kit)**.
-
-<a href="https://jsm.dev/pfolio25-kit" target="_blank">
-  <img src="public/images/readme-video-kit.png" alt="Video Kit Banner">
-</a>
-
-
-## <a name="more">🚀 More</a>
-
-**Advance your skills with JSM Pro Courses**
-
-Enjoyed creating this project? Dive deeper into our PRO courses for a richer learning adventure. They're packed with
-detailed explanations, cool features, and exercises to boost your skills. Give it a go!
-
-<a href="https://beta.jsmastery.pro/" target="_blank">
-  <img src="public/images/readme-bottom.png" alt="Project Banner">
-</a>
